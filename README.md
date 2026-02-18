@@ -1,2 +1,29 @@
-# e-commerce-tailwind
-This project is a Laravel-based REST API developed for practice and learning purposes. It includes CRUD operations, search functionality using query parameters, request validation, and follows RESTful API standards. The project is tested using Postman and structured with API versioning.
+
+# E-Commerce Tailwind
+
+A modern, responsive **e-commerce website** built with **Tailwind CSS**.  
+This project is ideal for practicing frontend development and building real-world UI components for online stores.
+
+## Features
+
+- Product listing and product detail pages
+- Responsive layout using Tailwind CSS
+- Shopping cart interface
+- Checkout page UI
+- Mobile-first design
+- Clean and reusable components
+
+## Technologies Used
+
+- HTML5 & CSS3
+- Tailwind CSS
+- Optional: Alpine.js for interactivity
+- Optional: Laravel/Node.js backend (for full-stack development)
+
+## Getting Started
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/<your-username>/e-commerce-tailwind.git
+
